@@ -1,0 +1,14 @@
+{
+  "slug": "AndersonTheorem",
+  "issue": "TuriMath/anderson-theorem#1",
+  "tier": 3,
+  "source": "T. W. Anderson, Proc. AMS 6 (1955) 170-176; Wikipedia 'Anderson's theorem'",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["MeasureTheory.lintegral_eq_lintegral_meas_le", "MeasureTheory.integral_eq_lintegral_of_nonneg_ae", "MeasureTheory.Measure.restrict_apply'", "MeasureTheory.Measure.measure_preimage_neg", "MeasureTheory.lintegral_add_right_eq_self", "Convex.linear_preimage", "ENNReal.rpow_le_rpow_iff"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Layer cake reduces to indicators of convex symmetric superlevel sets; Brunn's concavity principle (Convex.mul_volume_preimage_prodMk_rpow_add_mul_volume_preimage_prodMk_rpow_le, built on Prekopa-Leindler/Brunn-Minkowski) applied to the convex set {(s,x) | x in K, x+s*y in L} gives a concave, even fibre-volume root, hence monotone on [0,1]. Brunn-Minkowski/Prekopa-Leindler files ported from TauCeti (Apache-2.0, via busemann-theorem B1) into Theorems/AndersonTheorem/Lemmas/TauCeti; the final-step proof (Proof.lean) is ~110 lines. n=0 handled separately (y = c*y)."
+}
