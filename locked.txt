@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+b7b2ee740deb3aa097c14bbd488091a800ef1a6e3d9a4fc10be638516e83ac50  Theorems/AndersonTheorem/A.lean
+a8c8ece6e08facd572e6b548ffdb06f09922e8fa695bb829abdaba63a10adfb8  Theorems/AndersonTheorem/B.lean
+e0ed3d5b346a521b1cdb8dca1feb933ae1f525de50cc3015f778047665265332  Theorems/AndersonTheorem/Equiv.lean
